@@ -2,9 +2,7 @@ Description
 Now available on Google Play at
 <https://play.google.com/store/apps/details?id=ca.farrelltonsolar.classic>
 
-note: not currently compatible with Android 5 lollipop.
-
-Classic Monitor is a free status monitor for Midnite solar 's, Classic 150, 200, 250 Charge Controller. It is a Read Only Program, it does not write to the Classic.
+Classic Monitor is a status monitor for Midnite solar 's, Classic 150, 200, 250 Charge Controller. It is a Read Only Program, it does not write to the Classic.
 
 The software is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied.
 
@@ -16,4 +14,4 @@ Other features include a calendar view of the daily power readings and a chart v
 
 Basic support for the Tristar MPPT charge controller from Morningstar.
 
-Works with Android API level 10 (Gingerbread) and above.
+Works with Android API level 14 and above.
