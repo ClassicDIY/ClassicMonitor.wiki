@@ -4,6 +4,8 @@ Available on Google Play at
 
 [Documentation](http://www.skyetracker.com/classicmonitor/help_en.html)
 
+![SOC](https://github.com/graham22/Classic/blob/master/Google%20Play%20Picture/English/SOC.PNG)
+
 Classic Monitor is a status monitor for Midnite solar 's, Classic 150, 200, 250 Charge Controller. It is a Read Only Program, it does not write to the Classic.
 
 The software is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied.
