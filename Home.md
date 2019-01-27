@@ -2,7 +2,7 @@
 Available on Google Play at
 <https://play.google.com/store/apps/details?id=ca.farrelltonsolar.classic>
 
-[Documentation](http://www.skyetracker.com/classicmonitor/help_en.html)
+[Documentation](http://graham22.github.io/Classic/classicmonitor/help_en.html)
 
 ![SOC](https://github.com/graham22/Classic/blob/master/Google%20Play%20Picture/English/SOC.PNG)
 
