@@ -1,16 +1,12 @@
 
-Available on Google Play at
-<https://play.google.com/store/apps/details?id=ca.farrelltonsolar.classic>
+<p>
+<a href='https://play.google.com/store/apps/details?id=ca.farrelltonsolar.classic&hl=en&pcampaignid=pcampaignidMKT-Other-global-all-co-prtnr-py-PartBadge-Mar2515-1'><img alt='Get it on Google Play' src='https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png' width=200/></a>
+ 
+[![http://ClassicDIY.github.io/Classic/classicmonitor/help_en.html](https://img.shields.io/badge/Documentation-Help-blue?style=for-the-badge)](http://ClassicDIY.github.io/Classic/classicmonitor/help_en.html)
 
-[Documentation](http://graham22.github.io/Classic/classicmonitor/help_en.html)
+</p>
 
 ![SOC](https://github.com/graham22/Classic/blob/master/Google%20Play%20Picture/English/SOC.PNG)
-
-Classic Monitor is a status monitor for Midnite solar 's, Classic 150, 200, 250 Charge Controller. It is a Read Only Program, it does not write to the Classic.
-
-The software is provided "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied.
-
-Classic Monitor is NOT a product of Midnite solar, nor do they support this application!
 
 If the app detects a Whizbang Junior current monitor, the State Of Charge will display along with a bi-directional current gauge.
 
