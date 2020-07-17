@@ -1,0 +1,18 @@
+* My classic IP address keeps changing:
+ > Most routers have the option to reserve an IP address, you should reserve your classic IP address so it doesn't change.
+
+***
+
+ 
+
+* Auto discovery is not working:
+> Auto discovery relies on the UDP multicast protocol which might be blocked over wifi on some routers. After a reboot, your classic will broadcast it's IP address over UDP on your local subnet. You could try installing a UDP listener app from Google play to see if your device can receive the broadcast from the classic.
+
+***
+
+* Most of the time the app doesn't want to connect to the controller.
+> Try using a short ethernet cable from your classic to an ethernet switch next to your classic that is then connected to your wifi router.
+> Your classic is powered by your battery and your wifi router might be powered by the grid or inverter, the classic may not be able to send data over a long cable.
+
+
+***
