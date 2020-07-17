@@ -12,7 +12,7 @@
 
 * Most of the time the app doesn't want to connect to the controller.
 > Try using a short ethernet cable from your classic to an ethernet switch next to your classic that is then connected to your wifi router.
-> Your classic is powered by your battery and your wifi router might be powered by the grid or inverter, the classic may not be able to send data over a long cable.
+> Your classic is powered by your battery and your wifi router might be powered by the grid or inverter, the classic may not be able to send data over a long cable due to differences in the supply voltages.
 
 
 ***
