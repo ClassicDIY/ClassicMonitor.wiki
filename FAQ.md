@@ -11,7 +11,9 @@
 ***
 
 * Most of the time the app doesn't want to connect to the controller.
-> Try using a short ethernet cable from your classic to an ethernet switch next to your classic that is then connected to your wifi router.
+> * Make sure you are using the latest firmware version (2193) in your classic. Older versions had a number of communication issues.
+> * The classic only supports one network connection at a time, make sure you are not using the local app at the same time.
+> * Try using a short ethernet cable from your classic to an ethernet switch next to your classic that is then connected to your wifi router.
 > Your classic is powered by your battery and your wifi router might be powered by the grid or inverter, the classic may not be able to send data over a long cable due to differences in the supply voltages.
 
 
