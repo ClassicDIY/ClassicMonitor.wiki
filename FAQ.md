@@ -18,3 +18,9 @@
 
 
 ***
+
+* The Hour Log chart displays a sine wave or is incorrect
+> * Make sure your classic's clock has the date/time set correctly using the Local App.
+> * You can reset the timestamp of the last upload time in the settings of the app, this will cause it to reload all available data from the classic.
+
+***
